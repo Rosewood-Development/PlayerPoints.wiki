@@ -35,6 +35,7 @@ dependencies {
         <groupId>org.black_ixx</groupId>
         <artifactId>playerpoints</artifactId>
         <version>$VERSION$</version>
+    <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
