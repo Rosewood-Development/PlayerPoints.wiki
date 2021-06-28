@@ -2,6 +2,7 @@
 * **[Home](https://github.com/Rosewood-Development/PlayerPoints/wiki)**
 * **[Installation](https://github.com/Rosewood-Development/PlayerPoints/wiki#download--installation)**
   * [Dependencies](https://github.com/Rosewood-Development/PlayerPoints/wiki#dependencies)
+* **[Commands & Permissions](https://github.com/Rosewood-Development/PlayerPoints/wiki/Commands-&-Permissions)**
 ## API Usage
 * **[Getting Started](https://github.com/Rosewood-Development/PlayerPoints/wiki/API-Getting-Started)**
 ## Support
