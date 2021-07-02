@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'org.black_ixx:playerpoints:$VERSION$'
+    compile 'org.black_ixx:playerpoints:$VERSION$'
 }
 ```
 
