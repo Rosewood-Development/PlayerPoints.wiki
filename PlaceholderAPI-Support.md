@@ -6,3 +6,4 @@ There are two different uses for PlaceholderAPI in PlayerPoints. The first is us
 | --- | --- |
 | %playerpoints_points% | The number of points that a player has (eg. 1337) |
 | %playerpoints_points_formatted% | The number of points that a player has with number separators (eg. 1,337) |
+| %playerpoints_points_shorthand% | The number of points that a player has in shorthand notation (eg. 1.3k) |
