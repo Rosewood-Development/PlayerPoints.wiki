@@ -4,7 +4,7 @@ PlayerPoints contains an API for looking up and modifying a player's points bala
 ## Setup
 I recommend that you use either Gradle or Maven to include the dependency for PlayerPoints in your project. Do not shade the entire plugin into your jar, it should only be added as an implementation. An alternative to using a dependency manager is to download the jar and reference it within your IDE manually.
 
-Replace `$VERSION$` with the version of the plugin you are using. Versions 3.0.0 and newer are available.
+Replace `$VERSION$` with the version of the plugin you are using. Versions 3.2.0 and newer are available.
 
 ### Gradle
 
